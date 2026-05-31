@@ -1,0 +1,282 @@
+/* Universal */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* borde
+    r: 1px solid red; */
+}
+
+/* ============================== Navbar ============================== */
+
+.navbar {
+    height: 10dvh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #f0f0f0;
+}
+
+.center ul {
+    display: flex;
+    list-style: none;
+    gap: 5dvw;
+}
+
+.center ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.center ul li a:hover {
+    color: powderblue;
+    background-color: darkblue;
+    transform: scale(1.5);
+    padding: 10px 15px;
+    border-radius: 0 20px;
+}
+
+.left {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #444;
+}
+
+.right {
+    font-size: 1.5rem;
+    background-color: powderblue;
+    color: darkblue;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ============================== HAMBURGER MENU LIST ============================== */
+
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-list {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: black;
+    width: 75dvw;
+    height: 100dvh;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: all 0.5s ease-in-out;
+    width: 50%;
+}
+
+.menu-list a:hover {
+    color: powderblue;
+    transform: scale(1.2);
+    background-color: darkblue;
+    padding: 10px 15px;
+    border-radius: 0 20px;
+}
+
+.hamburger:focus .menu-list {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================== Main ============================== */
+
+.hero {
+    height: 90dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-left {
+    width: 50%;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between;
+    height: 55dvh;
+    padding-left: 10dvw;
+}
+
+.hero-left h1 {
+    font-size: 3rem;
+    color: #222;
+}
+
+.hero-left p {
+    font-size: 1.5rem;
+    color: #555;
+}
+
+.hero-left button {
+    padding: 20px;
+    width: 50%;
+    font-size: 1.2rem;
+    background-color: darkblue;
+    color: powderblue;
+    border-radius: 15px;
+    transition: all 0.8s ease-in-out;
+    cursor: pointer;
+}
+
+.hero-left button:hover {
+    /* background-color: powderblue;
+    color: darkblue; */
+    transform: scale(1.2) rotate(-5deg);
+}
+
+.hero-right {
+    width: 50%;
+    height: 55dvh;
+    padding-left: 5dvw;
+}
+
+.hero-right img {
+    height: 100%;
+}
+
+/* ============================== Media Queries ============================== */
+
+/* ============================== Tablet ============================== */
+
+@media (max-width: 1024px) and (min-width: 451px) {
+
+    .center ul li a {
+        font-size: 1rem;
+    }
+
+    .center ul li a:hover {
+        transform: scale(1.3);
+        padding: 8px 12px;
+    }
+
+    .left {
+        font-size: 1.7rem;
+    }
+
+    .right {
+        font-size: 1.3rem;
+    }
+
+    /* Main */
+
+    .hero-left {
+        padding-left: 4dvw;
+        justify-content: space-evenly;
+    }
+
+    .hero-left h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-left p {
+        font-size: 1.2rem;
+    }
+
+    .hero-left button {
+        width: 75%;
+        font-size: 1rem;
+    }
+
+    .hero-right {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-right img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* ============================== Mobile ============================== */
+
+@media (max-width: 450px) {
+
+    /* Navbar */
+
+    .center {
+        display: none;
+    }
+
+    .left {
+        font-size: 1.5rem;
+    }
+
+    .right {
+        font-size: 1rem;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    /* Main */
+
+    .hero {
+        flex-flow: column;
+    }
+
+    .hero-left {
+        height: 45%;
+        width: 100%;
+        padding-left: 1dvw;
+    }
+
+    .hero-left h1 {
+        font-size: 1.5rem;
+        color: #222;
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+        color: #555;
+    }
+
+    .hero-left button {
+        width: 50%;
+        font-size: 0.7rem;
+    }
+
+    .hero-right {
+        width: 100%;
+        height: 45%;
+        padding-left: 1dvw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-right img {
+        width: 50%;
+    }
+
+}
